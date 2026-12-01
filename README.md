@@ -34,9 +34,8 @@ Each sample represents a promotion application. Duplicate records within the sam
 
 ### Public Test Subset
 
-The authorized CTPD test subset is planned for public release in this repository. The complete CTPD dataset is not publicly distributed due to institutional data-sharing restrictions and personnel data privacy requirements.
-
-The release documentation will specify the included domains, experimental protocol, data partitions, random seeds, and corresponding results. The test subset alone is not sufficient to reproduce the complete training and validation procedure.
+The authorized CTPD test subset is publicly available 
+in the [dataset/test](./dataset/test) directory. The complete CTPD dataset is not publicly distributed due to institutional data-sharing restrictions and personnel data privacy requirements.
 
 ### Restricted Access to the Full Dataset
 
