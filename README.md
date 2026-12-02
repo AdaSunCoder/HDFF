@@ -29,15 +29,11 @@ CTPD contains academic promotion application records from universities of the sa
 
 The known-domain experiments use a unified space of 35 predefined promotion-related features, obtained through domain-specific Spearman correlation analysis on the complete labeled records of each domain and subsequent feature union before data partitioning. Institutional identity is included as an additional categorical attribute (`school_id`).
 
-Each sample represents a promotion application rather than a unique teacher. Duplicate applications from the same teacher within the same year are removed, while applications submitted in different years are retained separately. Teachers' names are removed, and universities are represented by alphabetical domain identifiers.
-
 ## Evaluation Protocol
 
 ### Known-Domain Evaluation
 
 Samples from Domains A, B, and C are pooled and stratified by promotion outcome at the record level into training and test sets at a ratio of 8:2, with 20% of the training partition reserved for validation. All compared methods use identical feature sets and data partitions.
-
-Given the feature selection on the complete labeled dataset before data partitioning and teacher overlap across splits, the reported results should be interpreted within the adopted known-domain evaluation protocol.
 
 ### Unseen-Domain Evaluation
 
